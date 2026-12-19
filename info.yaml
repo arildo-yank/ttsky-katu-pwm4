@@ -1,0 +1,52 @@
+# Tiny Tapeout · PWM4 (KATU-CHIP 0). Formato do gabarito ttsky-verilog-template (yaml_version 6). Guia: LEIA.md.
+project:
+  title:        "PWM4 - 4-channel SPI PWM (KATU-CHIP 0)"
+  author:       "Arildo Yank"
+  discord:      ""
+  description:  "Four 16-bit PWM channels with glitch-free updates, configured over SPI"
+  language:     "Verilog"
+  clock_hz:     50000000
+
+  tiles: "1x2"              # 161 x 225.76 um; o 1x1 (161 x 111.52 um) nao comporta as celulas
+
+  top_module:  "tt_um_katu_pwm4"
+
+  source_files:
+    - "tt_um_katu_pwm4.v"
+    - "pwm4.v"
+    - "spi_slave.v"
+    - "pwm4_core.v"
+
+pinout:
+  # Inputs
+  ui[0]: ""
+  ui[1]: ""
+  ui[2]: ""
+  ui[3]: ""
+  ui[4]: ""
+  ui[5]: ""
+  ui[6]: ""
+  ui[7]: ""
+
+  # Outputs
+  uo[0]: "pwm[0]"
+  uo[1]: "pwm[1]"
+  uo[2]: "pwm[2]"
+  uo[3]: "pwm[3]"
+  uo[4]: ""
+  uo[5]: ""
+  uo[6]: ""
+  uo[7]: ""
+
+  # Bidirectional pins
+  uio[0]: "spi_cs_n"
+  uio[1]: "spi_mosi"
+  uio[2]: "spi_miso"
+  uio[3]: "spi_sclk"
+  uio[4]: ""
+  uio[5]: ""
+  uio[6]: ""
+  uio[7]: ""
+
+# Do not change!
+yaml_version: 6
